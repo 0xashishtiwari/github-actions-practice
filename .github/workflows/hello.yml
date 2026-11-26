@@ -1,0 +1,23 @@
+# Workflow
+# Should have Name
+name: Hello
+
+on: 
+  workflow_dispatch: 
+
+# Jobs
+#Should  be inside the workdflow
+jobs:
+  say-hello:
+      # Creates a Ephermal container with Ubuntu running
+      runs-on: ubuntu-latest
+      # That ephermal container will have steps to execute, hence name those steps 
+      steps:
+        - name: Say hello to everyone
+          run: echo "Hello Dosto"
+
+# Steps
+# Should be inside the job
+
+# Actions
+# Should be inside the steps
